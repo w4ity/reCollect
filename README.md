@@ -4,12 +4,12 @@
 
 <div align="center">
 
-![Version](https://img.shields.io/badge/version-1.2.3-14b8a6?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0.0-14b8a6?style=flat-square)
 ![Platform](https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![Size](https://img.shields.io/badge/size-3.3&nbsp;MB-blue?style=flat-square)
+![Size](https://img.shields.io/badge/size-3.5&nbsp;MB-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-proprietary-red?style=flat-square)
 
-**[⬇️ Download reCollect v1.2.3](reCollect-v1.2.3.apk)** · [What's new](#-whats-new) · [Installation](#-installation)
+**[⬇️ Download reCollect v2.0.0](reCollect-v2.0.0.apk)** · [What's new](#-whats-new) · [Installation](#-installation)
 
 </div>
 
@@ -35,40 +35,48 @@ Unlike other tracking apps, **your data is 100% yours**: it stays on your device
 - 🛡️ Duplicate detection when you add a title you already own
 
 **Make it yours**
-- 🎨 **Color themes** (Forest, Ocean, Rose…) plus a **custom accent color**
+- 🎨 **11 color themes** (Midnight, Sunset, Forest, Ocean, Rose, Light, plus 5 pastel themes: Lilac Cinema, Peach & Ribbon, Moonlit Night, Bubblegum Pink, Cat Sunset) and a **custom accent color**
 - 🌍 Available in **English, Spanish and Russian**
-- 🏆 **Achievements** that unlock as you use the app
+- 🏆 **Achievements**, **Genre Radar** & viewer archetypes, **shareable taste cards** (4:5 / 9:16 PNG), and weekly discovery challenges
 - 👋 Welcome tutorial to get you started in 30 seconds
 
 **Your data, safe**
 - 💾 **Offline-first**: everything works without a connection
-- 📥📤 **Backup & restore** to a single JSON file, with an automatic snapshot before any import
+- 📥📤 **Backup & restore** to a single JSON file (including your activity log), with an automatic snapshot before any import
+- 🔄 **Import your history** from **Letterboxd**, **MyAnimeList**, and **AniList**
 - 🧯 Data protection under the hood: atomic writes, quarantine for corrupted data, and undoable actions
 
 ## 📸 Screenshots
 
-| Home & progress | Your vault | Trending |
+| Home & progress | Library | Trending |
 |:---:|:---:|:---:|
-| ![Home screen with episode progress](capturas/01-inicio-progreso.png) | ![Vault with filters](capturas/02-biblioteca.png) | ![Trending with posters](capturas/03-tendencias.png) |
-| **Add & smart search** | **Detail & ratings** | **Personalization** |
+| ![Home screen with episode progress](capturas/01-inicio-progreso.png) | ![Library with filters](capturas/02-biblioteca.png) | ![Trending with posters](capturas/03-tendencias.png) |
+| **Add & smart search** | **Detail & ratings** | **11 themes & languages** |
 | ![Add with smart search](capturas/06-anadir-busqueda.png) | ![Detail sheet with rating](capturas/07-detalle.png) | ![Themes, colors and languages](capturas/04-temas-idiomas.png) |
+| **Profile & stats** | **Genre Radar** | **Activity & habits** |
+| ![Profile stats overview](capturas/08-perfil-stats.png) | ![Genre Radar and archetype](capturas/12-radar-generos.png) | ![Activity log and diary](capturas/13-actividad-diario.png) |
+| **Shareable taste card** | | |
+| ![Share card preview](capturas/14-share-card.png) | | |
 
 ## 📥 Installation
 
-> **Requirements**: Android 7.0 or newer · ~3.4 MB of space
+> **Requirements**: Android 7.0 or newer · ~3.5 MB of space
 > **Devices**: works on phones and tablets from any manufacturer (Samsung, Xiaomi, Pixel, Motorola…) — the app contains no device-specific code and adapts to any screen size and aspect ratio, including the latest Android 15+ edge-to-edge displays.
 
-1. **Download** the APK: **[reCollect-v1.2.3.apk](reCollect-v1.2.3.apk)** (download button at the top right of the page that opens)
+> [!TIP]
+> **Updating from an older version?** Before installing `v2.0.0`, the safest and easiest step is to export a **manual JSON backup** from **Profile / Stats → Settings → Backups**. If Android asks you to uninstall the previous version before installing the new APK, simply install `v2.0.0` and restore your backup afterward — all your titles, ratings, and history will come right back.
+
+1. **Download** the APK: **[reCollect-v2.0.0.apk](reCollect-v2.0.0.apk)** (download button at the top right of the page that opens)
 2. **Open the file** on your phone
 3. If Android warns you about installing from an *unknown source*, accept — this is normal for apps installed outside the Play Store. The app is digitally signed by its author
-4. Done! Open reCollect and add your first title 🎉
+4. Done! Open reCollect and add your first title (or restore your backup) 🎉
 
 <details>
 <summary><b>Installation problems?</b></summary>
 
 - **"Installation blocked"**: go to Settings → Security (or Settings → Apps → Special access) and allow *Install unknown apps* for your browser or file manager.
-- **"App not installed"**: make sure the APK downloaded completely (it should weigh ~3.4 MB) and that you're on Android 7.0 or newer.
-- **Updating from an older version**: just install the new APK on top; all your data is preserved.
+- **"App not installed"**: make sure the APK downloaded completely (it should weigh ~3.5 MB) and that you're on Android 7.0 or newer.
+- **Updating from an older version**: export a manual JSON backup first just in case; if installing on top fails, uninstall the old version, install `v2.0.0`, and restore your backup.
 </details>
 
 ## 🔒 Privacy
@@ -98,6 +106,19 @@ Your data is deleted. Before uninstalling or switching phones, export a backup f
 Yes: export the backup on the old phone, send the file to yourself (WhatsApp, email…), and import it on the new one.
 
 ## 📋 What's new
+
+### v2.0.0 — *December 2026*
+
+The biggest reCollect update yet — a full UI/UX overhaul, Genre Radar, activity tracking, and external importers:
+
+- 🧭 **Genre Radar & Viewer Archetypes**: interactive 6-axis hexagon chart comparing *Movies & Series* vs *Anime & Manga* with Count/Affinity/Comparison modes, taste insights, achievements, and weekly discovery challenges
+- 🖼️ **Shareable Taste Cards**: export your Genre Radar and archetype as a crisp **4:5 or 9:16 PNG** card, or copy a localized text summary
+- 📊 **Profile & Stats overhaul**: rebuilt **Overview**, **Genre Radar**, and **Activity & Habits** tabs with accurate multi-season episode counts, real `runtimeMin`, rewatch multipliers, rating histogram, and top 4 favorites
+- 📅 **Activity Ledger, Streaks & Diary**: daily/weekly/monthly stacked activity chart, active/best streaks, and chronological watch/read diary with full undo/rollback support
+- 🔄 **External Importers**: bring your history from **Letterboxd**, **MyAnimeList**, and **AniList** with automatic TMDB/AniList resolution, deduplication, and import undo
+- 🎨 **11 themes & visual polish**: Midnight, Sunset, Forest, Ocean, Rose, Light, plus 5 pastel themes (*Lilac Cinema*, *Peach & Ribbon*, *Moonlit Night*, *Bubblegum Pink*, *Cat Sunset*) with subtle decorative SVGs and a custom accent color
+- ✨ **UI/UX refinement (`unslop` pass)**: nested radii, unified easing, elevated `+1` controls, Home `Recent` rail bubbling updated titles, and smarter auto-`COMPLETED` progression on final episode/chapter increments
+- 🛡️ **Reliability & i18n hardening**: full `en`/`es`/`ru` parity (including Russian genre mapping), diacritic-insensitive search, circuit breakers & discover fallback for Trends, atomic v6 backup round-trips (including `activityLog`), and 413 passing automated tests
 
 ### v1.2.3 — *October 2026*
 
@@ -161,12 +182,6 @@ Big quality-of-life update:
 React · Vite · Tailwind CSS · Zustand · Capacitor · Data from TMDB
 
 *(The app is distributed as a compiled APK only; the source code is not public.)*
-
-## 💌 Support
-
-reCollect is free, private and ad-free, and it stays that way. If it's useful to you,
-you can support its development on **[Ko-fi](https://ko-fi.com/w4itytips)** — every coffee helps! ☕
-
 
 ## 📄 License
 
